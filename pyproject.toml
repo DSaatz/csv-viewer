@@ -1,0 +1,12 @@
+[project]
+name = "csv-viewer"
+version = "0.1.0"
+description = "A fast terminal-based CSV viewer with query support."
+authors = [{ name = "DSaatz" }]
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = ["pandas", "textual>=0.50"]
+
+[project.scripts]
+csv-viewer = "csvviewer.app:main"
