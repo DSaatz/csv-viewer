@@ -15,3 +15,8 @@ A python based csv viewer cli-tool, since I couldn't find any solution that fit 
 - Enter your pandas query to find what you're searching for in the table.
 - Press esc in the terminal window to close the process.
 - Ctrl + p allows you some minor customization settings.
+
+## UI
+- This features a full fletched ui build with [textual](https://textual.textualize.io/)
+- Example of usage inside a vscode embedded powershell terminal:
+  <img src="https://imgur.com/a/w5bkwcS">
